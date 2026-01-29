@@ -12,7 +12,7 @@ function processUserDataPromise(userId) {
         return Promise.reject(`Error fetching user: ${error}`);
       }
 
-      if (error === "Invalid user data." || error === "No user data provided for processing.") {
+      if (error === "Invalid user data." || error ==  = "No user data provided for processing.") {
         return Promise.reject(`Error processing data: ${error}`);
       }
 
